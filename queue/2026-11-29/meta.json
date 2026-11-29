@@ -1,0 +1,22 @@
+{
+ "videos": [
+  {
+   "file": "v1.mp4",
+   "title": "This crab was picking favorites 🦀 #shorts",
+   "description": "Will Gloop survive the giant crab? 🦀\nNew Gloop challenges every day!\nSee you next challenge 👋\n#shorts #gloop #survival #crab",
+   "publishAt": "2026-11-29T14:00:00+01:00"
+  },
+  {
+   "file": "v2.mp4",
+   "title": "Will Gloop survive the YAWNING HIPPO? 🦛 #shorts",
+   "description": "Will Gloop survive the yawning hippo? 🦛\nNew Gloop challenges every day!\nSee you next challenge 👋\n#shorts #gloop #survival #hippo",
+   "publishAt": "2026-11-29T18:00:00+01:00"
+  },
+  {
+   "file": "v3.mp4",
+   "title": "Nobody told the balloon where to land 🎈 #shorts",
+   "description": "Will Gloop survive the hot-air balloon? 🎈\nNew Gloop challenges every day!\nSee you next challenge 👋\n#shorts #gloop #survival #balloon",
+   "publishAt": "2026-11-29T21:00:00+01:00"
+  }
+ ]
+}
