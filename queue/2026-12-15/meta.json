@@ -1,0 +1,16 @@
+{
+ "videos": [
+  {
+   "file": "v1.mp4",
+   "title": "That manatee wanted a closer look 🌊 #shorts",
+   "description": "Will Gloop survive the curious manatee? 🌊\nNew Gloop challenges every day!\nSee you next challenge 👋\n#shorts #gloop #survival #manatee",
+   "publishAt": "2026-12-15T12:00:00+01:00"
+  },
+  {
+   "file": "v2.mp4",
+   "title": "You won't guess who the seagull grabs first 🐦 #shorts",
+   "description": "Will Gloop survive the giant seagull? 🐦\nNew Gloop challenges every day!\nSee you next challenge 👋\n#shorts #gloop #survival #seagull",
+   "publishAt": "2026-12-15T18:00:00+01:00"
+  }
+ ]
+}
