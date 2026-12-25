@@ -64,8 +64,8 @@ def costume(c, t, kind, behind=False):
         c.arc(0, -90, 14, 0, 2 * math.pi); _fill(c, '#3ab05a')
 
 def apply(kind):
-    def draw_blob(c, t, x, y, mood, squash=0.0, R=86, skin=DEFAULT, sweat=True, dizzy=False, rot=0.0):
-        gloop = tuple(skin) == DEFAULT
+    def draw_blob(c, t, x, y, mood, squash=0.0, R=86, skin=DEFAULT, sweat=True, dizzy=False, rot=0.0, gloop=None):
+        if gloop is None: gloop = tuple(skin) == DEFAULT   # pass gloop=True when Gloop's skin is tinted (melt/freeze)
         if gloop:
             c.save(); c.translate(x, y); c.rotate(rot); c.scale(R / 86, R / 86); costume(c, t, kind, behind=True); c.restore()
             if kind == 'snowman': skin = SNOW_SKIN
